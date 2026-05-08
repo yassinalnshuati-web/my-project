@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+<rect width="800" height="400" fill="#2454d6"/>
+<circle cx="180" cy="200" r="90" fill="#ff8a3d"/>
+<text x="400" y="190" font-size="44" text-anchor="middle" fill="white" font-family="Arial">SVU Events</text>
+<text x="400" y="250" font-size="26" text-anchor="middle" fill="white" font-family="Arial">University Events Guide</text>
+</svg>
